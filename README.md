@@ -13,10 +13,17 @@ Standalone arm control for handshake_server. Replaces xr_teleoperate imports.
 
 ## Dependencies
 
-- unitree_sdk2py
-- pinocchio, casadi (for IK)
-- numpy
-- pymodbus, cyclonedds (for Inspire Hand / grasp_on_palm_trigger)
+| Package | Purpose | Install |
+|---------|---------|---------|
+| unitree_sdk2py | G1 robot DDS communication | (Unitree SDK) |
+| pinocchio | Robot kinematics | `pip install pin` |
+| casadi | IK optimization | `pip install casadi` |
+| numpy | Numerics | `pip install numpy` |
+| pymodbus | Inspire Hand Modbus TCP | `pip install pymodbus` |
+| cyclonedds | Inspire Hand DDS | `pip install cyclonedds` |
+| flask | HTTP server | `pip install flask` |
+
+All at once: `pip install pin casadi numpy pymodbus cyclonedds flask`
 
 ## Assets
 
